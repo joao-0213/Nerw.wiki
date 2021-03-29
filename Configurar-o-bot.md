@@ -15,6 +15,8 @@ Exemplo: `pythonXY` é igual a `python39`. `Python X.Y` é igual a `Python 3.9`
 
 1. Instale todas as dependências do pip (`pipX.Y install -r requirements.txt`)
 
+1. Mova o executável do Stockfish para a pasta *config*, e renomeie o arquivo para `stockfish` (usuários de Windows: lembre-se de deixar o formato `.exe`!)
+
 1. Crie um arquivo chamado *credentials.yaml* na pasta *config*.
 
 1. Use o seguinte esquema no *credentials.yaml*:
