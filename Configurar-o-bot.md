@@ -13,7 +13,7 @@ Exemplo: `pythonXY` é igual a `python39`. `Python X.Y` é igual a `Python 3.9`
 
 1. Clone o repositório.
 
-1. Instale todas as dependências do pip (`pip install -r requirements.txt`)
+1. Instale todas as dependências do pip (`pipX.Y install -r requirements.txt`)
 
 1. Crie um arquivo chamado *credentials.yaml* na pasta *config*.
 
