@@ -33,7 +33,7 @@ Você pode pegar a sua chave do OpenWeather [aqui](https://openweathermap.org/ap
 
 Existe um [tutorial do Spotify](https://developer.spotify.com/documentation/general/guides/app-settings/#register-your-app) ensinando a como pegar o Client ID e secret.
 
-(nota²: Se você não for hostear o bot oficial, **nunca** mude o valor de *ENVIROMENT*)
+(nota: Se você não for hostear o bot oficial, **nunca** mude o valor de *ENVIROMENT*)
 
 ### Passos específicos para UNIX
 Você deve instalar os seguintes pacotes usando o seu gerenciador de pacotes preferido (`apt-get`, `yum`, `dnf` ou outro).
