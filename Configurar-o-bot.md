@@ -26,8 +26,12 @@ TOKEN: "token"
 PREFIXO: "prefixo"
 ENVIROMENT: "STABLE"
 OPENSTREETMAP_KEY: "chave do openweather aqui"
+SPOTIFY_CLIENT_ID: "o seu Client ID do spotify aqui"
+SPOTIFY_SECRET: "o segredo do seu app do spotify"
 ```
-(nota: você pode pegar a sua chave do OpenWeather [aqui](https://openweathermap.org/api))
+Você pode pegar a sua chave do OpenWeather [aqui](https://openweathermap.org/api)
+
+Existe um [tutorial do Spotify](https://developer.spotify.com/documentation/general/guides/app-settings/#register-your-app) ensinando a como pegar o Client ID e secret.
 
 (nota²: Se você não for hostear o bot oficial, **nunca** mude o valor de *ENVIROMENT*)
 
