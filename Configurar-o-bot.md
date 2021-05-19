@@ -31,7 +31,7 @@ SPOTIFY_SECRET: "o segredo do seu app do spotify"
 ```
 Você pode pegar a sua chave do OpenWeather [aqui](https://openweathermap.org/api)
 
-Existe um [tutorial do Spotify](https://developer.spotify.com/documentation/general/guides/app-settings/#register-your-app) ensinando a como pegar o Client ID e secret.
+Existe um [tutorial do Spotify](https://developer.spotify.com/documentation/general/guides/app-settings/#register-your-app) ensinando a como pegar o Client ID e secret. Você não precisa pegar a chave do Spotify e a do OWM, porém o comando `musicrecommend` e o `tempo` não irão funcionar, se as chaves respectivas não forem informadas.
 
 (nota: Se você não for hostear o bot oficial, **nunca** mude o valor de *ENVIROMENT*)
 
