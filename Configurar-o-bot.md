@@ -48,3 +48,27 @@ Você deve instalar os seguintes pacotes usando o seu gerenciador de pacotes pre
 1. Baixe o [UniConvertor](https://www.amazon.com/clouddrive/share/yryx2jwdJg4xJbZeIRbUco8EZR7tSUc8ttHkY62SOUz)
 1. Vá na pasta do UniConvertor (usualmente em `%PROGRAMFILES%\UniConvertor-2.0rc4`) e copie todo o conteúdo da pasta `dlls` até a `%SYSTEMROOT%\System32`
 1. Baixe o [ffmpeg](https://ffmpeg.org) e coloque a pasta `bin` no seu PATH.
+
+**Pronto**, a sua instância do bot deve funcionar normalmente! Não se esqueça de dar aquele ping maroto.
+
+![Resultado esperado](https://media.discordapp.net/attachments/597152913655201813/844563118839037972/unknown.png)
+
+# Troubleshooting
+
+## Fiz tudo direitinho mas mesmo assim recebi um PermissionError na hora de rodar :sob: 
+
+Normalmente isso acontece por causa do executável do stockfish.
+
+UNIX:
+* Você se esqueceu de dar um `chmod` no executável. vá na pasta *config* e digite no terminal:
+    ```sh
+    $ chmod 777 ./stockfish
+    ```
+Se não recebeu nenhum retorno, significa que deu certo!
+
+Windows:
+* É meio raro, mas se acontecer você pode digitar no CMD:
+    ```bat
+    > takeown {SEU NOME DE USUÁRIO} /f stockfish.exe
+    ```
+Recoloque `{SEU NOME DE USUÁRIO}´ pelo... seu nome de usuário?
